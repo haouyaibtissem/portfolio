@@ -277,6 +277,16 @@ nav ul a:hover, .logo:hover, .socials a:hover, .links a:hover {
   box-shadow: 0 14px 20px -6px rgba(0,0,0,.5);
   filter: brightness(1.12);
 }
+body, .box, .card, .btn.dark {
+  background-color: #5a0d16;
+}
+body, .box, .card {
+  background-image: linear-gradient(#5a0d16, #5a0d16);
+}
+.light, .mock, .step.hl {
+  background-color: #f1e295;
+  background-image: linear-gradient(#f1e295, #f1e295);
+}
 @media (max-width: 900px) {
   nav {
     flex-direction: column;
