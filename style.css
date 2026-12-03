@@ -1,6 +1,8 @@
 :root{
     --red:#5a0d16;
-    --cream:#f1e295
+    --cream:#f1e295;
+    color-scheme: only light
+
 }
 *{
     margin:0;
@@ -276,6 +278,20 @@ nav ul a:hover, .logo:hover, .socials a:hover, .links a:hover {
   filter: brightness(1.12);
 }
 @media (max-width: 900px) {
+ nav {
+    flex-direction: column;
+    gap: 14px;
+    padding: 18px 12px;
+}
+ nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin: 0;
+    font-size: .75rem;
+}
+ .socials { top: 140px; left: 16px; }
  nav .btn { 
     display: none
  }
